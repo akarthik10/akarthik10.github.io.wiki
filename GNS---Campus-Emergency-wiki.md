@@ -49,3 +49,7 @@ In progress
 Campus Emergency Portal
 =======================
 In progress
+
+Campus Emergency Integration test
+=================================
+Documentation available at https://github.com/akarthik10/emergency-integration-test
