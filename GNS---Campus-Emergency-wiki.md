@@ -7,8 +7,8 @@ Travis Check script
 This script is used to initiate test runs on Travis CI environment.
 Script location and documentation: https://github.com/MobilityFirst/GNS/pull/54
 
-Wiki branch in GNS
-==================
+wiki2 branch in GNS - for generating a wiki website
+===================================================
 
 This branch was created to run a Jekyll instance that automatically generates HTML from markdown files after doing appropriate processing. In addition to the regular Jekyll functionality, the script accepts two types of additional tags:
 
@@ -33,15 +33,14 @@ More notes:
 -----------
 1. Blueprint of Wiki pages: https://www.evernote.com/shard/s457/sh/b51275af-fe47-43c5-bb6c-5a8079febebc/3b0da25386b89bbe6d6159ba42be5eb9
 
-Campus Emergency App
-====================
-Documentation updated at https://github.com/akarthik10/emergency-notifier-app
-
-iOS translation - repository
-============================
+iOS translation of GNSClient library
+====================================
 Translation script and generated files, generated iOS library
 Documentation available at https://github.com/MobilityFirst/GNSClients_iOS
 
+Campus Emergency App
+====================
+Documentation updated at https://github.com/akarthik10/emergency-notifier-app
 
 Campus Emergency Android App
 ============================
