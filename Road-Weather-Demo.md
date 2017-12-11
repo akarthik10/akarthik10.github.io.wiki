@@ -108,7 +108,7 @@
 ## Experiment
 1. Fill in postman "raw" field with sample event data for severe hazard. Change location of severe hazard appropriately (You can change first digit after decimal point). FYI, CS location building is at `[-72.531218, 42.395452]`. Set your preference in app for "severe_hazard" to something small, say 200 or 300. Issue **send** in postman and you should see notification arrive. 
 2. Same as 1, but use "moderate_hazard" instead. 
-3. Now, set event location to some place away (say, South Amherst, at [-72.5283814,14, 42.3287737]) for both events. Sending such an event should not send you any alert.
+3. Now, set event location to some place away (say, South Amherst, at `[-72.5283814,14, 42.3287737]`) for both events. Sending such an event should not send you any alert.
 4. From road_temperature policy, we see that it also depends on `moderate_hazard`, so ensure that at least one event of moderate_hazard has been sent. Set `road_temperature` preference in the app to 20 and issue events with temperature values 35, 30 and 25 one after the other. You should see no notification arrive, because your preference is below 20. Now set `road_temperature` preference in app to 35 and issue events for 35, 30 and 25. You should see <No notification>, <Notification> and <Notification> respectively.
 ## Known issues:
 If you send any alert without some of the required fields used in the computation of conditional expressions, you will see an "error" response with the type of exception. This isn't very descriptive at the moment, but the server continues without crashing as it should.
