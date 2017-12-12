@@ -98,7 +98,7 @@
     ```
     {
     	"event_id":"123456",
-    	"stream_id":"moderate_hazard",
+    	"stream_id":"road_temperature",
     	"event_data":
     	{
     		"value": 55.5
