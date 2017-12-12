@@ -101,7 +101,7 @@
     	"stream_id":"moderate_hazard",
     	"event_data":
     	{
-    		"location": {"coordinates":[-72.52754392581889,42.35052314479902],"type":"Point"}
+    		"value": 55.5
     	}
     }
     ```
